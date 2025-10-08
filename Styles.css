@@ -1,0 +1,101 @@
+/* Global Reset */
+body{
+    background-color: lightblue;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Colors */
+:root {
+  --primary: black;
+  --secondary: #F1C40F;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  background: var(--primary);
+  color: black;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-link {
+  margin: 0 10px;
+  color: black;  
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  height: 50px;
+}
+
+.a{
+    background-color: black;
+    color: white;
+}
+.b{
+    background-color: black;
+    color: white;
+}
+.c{
+    background-color: black;
+    color: white;
+}
+.d{
+    background-color: black;
+    color: white;
+}
+.hero {
+  background: url('hero-bg.jpg') center/cover no-repeat;
+  color: black;
+  text-align: center;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 3em;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 1.2em;
+  color: balck;
+}
+
+.btn {
+  background: var(--secondary);
+  color: black;
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #d4ac
+}
+
+footer{
+    background-color: black;
+    color: white;
+}
